@@ -1,0 +1,2 @@
+address	date	sha256	file
+https://arxiv.org/e-print/2511.08785v1	2026-12-18	f7f836907a2873938fcce538d5c1e8f609343d1efdd9d80f5394e25ff1ce878a	arxiv-2511.08785v1-src.tar.gz (unpacked to arxiv-src/, not compiled)

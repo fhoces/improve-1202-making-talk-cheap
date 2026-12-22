@@ -1,0 +1,40 @@
+MADE UP, FOR EXECUTION ONLY: unit tests with planted values (test/test_units.py) and the end-to-end run
+signal values on the 18/28 lattice: passed
+copy-paste rule zeroes the custom criteria below 0.04: passed
+no other proposal gives d = 1 (custom kept): passed
+signal range 0 to 18: passed
+levenshtein hand cases: passed
+normalised minimum distance per worker: passed
+stub raises without a scores file: passed
+consideration: steps 1 and 3b on a hand case (hire kept, late application out): passed
+group labels: passed
+effort correction: slopes recovered: passed
+effort correction: worker effects track planted ones: passed
+effort correction: V_eta near planted: passed
+effort correction: cap holds: passed
+signal production slopes positive: passed
+likelihood gradient matches finite differences: passed
+reduced form recovers planted alpha, slopes and pi: passed
+structural form recovers planted alpha, beta and pi: passed
+win probability derivatives match finite differences: passed
+FOC round trip recovers planted cost and ability: passed
+beliefs weakly increasing: passed
+beliefs near the planted function: passed
+beliefs flat beyond the end bins: passed
+bid bins hold 30, 50, 100 and 250: passed
+t copula recovers planted correlation: passed
+drawn bids inside 30 to 250: passed
+solver matches the closed form for one worker: passed
+with beta = 0 no-signaling and full information coincide: passed
+low and high starts reach the same fixed point: passed
+interior bids carry at least the logit markup 1/|alpha|: passed
+flat beliefs: status quo and no signaling give the same shares: passed
+sign: without signals the top fifth loses share and the bottom fifth gains: passed
+end-to-end run of code/run_all.py on test/madeup_raw (made-up raw files, all chain steps): passed
+the last sample day counts in full: passed
+every switch is read by the code: passed
+a missing reputation score stops the run: passed
+proposals on posts outside the sample enter the copy-paste distance: passed
+no proposal is compared with a second copy of itself: passed
+the switch belief_bins reaches the belief step: passed
+applications without scores are counted in the log: passed

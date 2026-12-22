@@ -1,0 +1,86 @@
+Checks of the code against numbers printed in the paper (arXiv v1 TeX source). No number here comes from made-up files.
+Match rule for the main output, if the code is ever run on the data: the SQ and NS shares of hires in the bottom and top ability fifths within 4 percent in levels, and their percent changes rounding to 14.06 and -18.74 (to confirm).
+
+Signal on the lattice 18/28 x (2 custom + generic): printed signal 3.86
+  printed: 3.86
+  computed here: raw points 6.004; nearest lattice value 6 x 18/28 = 3.8571
+  verdict: match (rounds to the printed digits)
+  source: pre-LLM median, TEX line 363
+
+Signal on the lattice 18/28 x (2 custom + generic): printed signal 6.43
+  printed: 6.43
+  computed here: raw points 10.002; nearest lattice value 10 x 18/28 = 6.4286
+  verdict: match (rounds to the printed digits)
+  source: post-LLM median, TEX line 363
+
+Signal on the lattice 18/28 x (2 custom + generic): printed signal 6.00
+  printed: 6.00
+  computed here: raw points 9.333; nearest lattice value 9 x 18/28 = 5.7857
+  verdict: DIFFERENCE INSIDE THE PAPER: not a value the printed formula can produce (it needs a non-integer raw sum); the formula is kept as printed
+  source: pre-LLM example 1, TEX line 1672
+
+Signal on the lattice 18/28 x (2 custom + generic): printed signal 14.79
+  printed: 14.79
+  computed here: raw points 23.007; nearest lattice value 23 x 18/28 = 14.7857
+  verdict: match (rounds to the printed digits)
+  source: pre-LLM example 2, TEX line 1691
+
+Signal on the lattice 18/28 x (2 custom + generic): printed signal 14.79
+  printed: 14.79
+  computed here: raw points 23.007; nearest lattice value 23 x 18/28 = 14.7857
+  verdict: match (rounds to the printed digits)
+  source: post-LLM example 1, TEX line 1728
+
+Signal on the lattice 18/28 x (2 custom + generic): printed signal 10.93
+  printed: 10.93
+  computed here: raw points 17.002; nearest lattice value 17 x 18/28 = 10.9286
+  verdict: match (rounds to the printed digits)
+  source: post-LLM example 2, TEX line 1747
+
+Table D1: applications in the 56 groups against the pre-LLM sample size
+  printed: approximately 960,000 applications (TEX line 268)
+  computed here: 957,041 (sum of the 56 rows)
+  verdict: match at the printed rounding (within 0.4 percent)
+  source: TEX tables/x_groups_sum_stats.tex
+
+Table D1: share of applications with a valid effort, pre-LLM
+  printed: 59.76 percent (TEX line 288, footnote)
+  computed here: 571,919 of 957,041 = 59.76 percent
+  verdict: match within 0.1 point
+  source: TEX tables/x_groups_sum_stats.tex
+
+Conditional hiring rate, SQ: unconditional rate / (1 - abandon rate 42.51 percent)
+  printed: 71.08 percent (TEX line 971)
+  computed here: 40.86 / 0.5749 = 71.07 percent
+  verdict: match within rounding of the printed inputs
+  source: TEX line 971, Table 6 (tables/demand_estimates_sum_stats.tex)
+
+Conditional hiring rate, NS: unconditional rate / (1 - abandon rate 42.51 percent)
+  printed: 69.98 percent (TEX line 971)
+  computed here: 40.23 / 0.5749 = 69.98 percent
+  verdict: match within rounding of the printed inputs
+  source: TEX line 971, Table 6 (tables/demand_estimates_sum_stats.tex)
+
+Average winning bid, NS against SQ
+  printed: -4.94 percent (TEX line 956)
+  computed here: (102.68 - 108.02) / 108.02 = -4.94 percent
+  verdict: match
+  source: TEX line 956
+
+Conditional hiring rate change
+  printed: -1.10 points, a 1.5 percent drop (TEX line 971)
+  computed here: 69.98 - 71.08 = -1.10 points; -1.55 percent
+  verdict: match
+  source: TEX line 971
+
+Main output against Figure 14 bars (read on 2026-12-15, recomputed on 2026-12-21 by test/check_printed.py)
+  printed: +14.06 percent (bottom fifth) and -18.74 percent (top fifth), TEX line 1021
+  computed here: bars read from the vector drawing: +15.9 and -17.4 percent (four lowest and four highest of 20 bars)
+  verdict: DIFFERENCE INSIDE THE PAPER, unresolved (bin edges and the quintile population are not printed); the code reports shares by ability fifth cut over the estimated distribution, with a switch
+  source: graphs/hired_ability_cost_quantile_hist_no_vs_sq_combined.pdf in the arXiv source, PDF p. 59
+
+Main output on the authors' data
+  printed: +14.06 and -18.74 percent
+  computed here: not run: the Freelancer.com data are private
+  verdict: no check possible
+  source: TEX line 1021

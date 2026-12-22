@@ -1,0 +1,5 @@
+PASTE HERE the scoring prompt of Appendix C.1 of the paper (PDF pages 91 to 94): the setup text, then the instructions and the nine
+criteria with their rubrics, in the order the paper prints them. The text is the authors' and is not copied in this repository.
+The paper does not print the JSON lines or the scored examples of the prompt: add your own. The file used by the census project was
+the setup text, the instructions and the nine criteria joined by blank lines, 1,779 words; its sha256 is
+2b735e11c346dd1c9916e0aaf12fac585f7a64d1896b95322f4df2c7bc949850
