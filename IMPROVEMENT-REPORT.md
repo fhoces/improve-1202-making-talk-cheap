@@ -5,8 +5,8 @@
 | Study | Making Talk Cheap: Generative AI and Labor Market Signaling |
 | Authors | Anaïs Galdin and Jesse Silbert, 2025 (job market paper) |
 | Version used | arXiv 2511.08785 v1, 11 November 2025, https://arxiv.org/abs/2511.08785 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written by the census project, not run on the authors' data; mark "our code" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written by the census project, not run on the authors' data; mark "our code" |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (second check, corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 15.86 dollars at API list prices: 13.27 for the plan, code and checks of 18 December and 2.59 for the second check |
@@ -15,7 +15,7 @@
 The paper asks who gets hired on Freelancer.com when AI makes written applications free. In its model the share of hires
 from the bottom fifth of ability rises by 14.06 percent and the share from the top fifth falls by 18.74 percent (PDF
 p. 59). The authors posted no code or data under their own names. This work adds Python code for every step from the
-platform's records to those two numbers. This moves the study from 3 to 4 of 7: code now exists, though it cannot be
+platform's records to those two numbers. This moves the study from 2 to 3 of 6: code now exists, though it cannot be
 run without the platform's records.
 
 ## 2. What the authors published
@@ -34,7 +34,7 @@ was written by the research computing group of Dartmouth, the university of one 
 its package file names a staff member of that group, and its description names this paper. The paper thanks the group (PDF
 p. 1) and does not name or link the repository. The repository holds code for one step only, the scoring of proposals by a
 language model. It holds no data file, no license, no data and no code for the signal's formula, the estimates or the
-counterfactual. The project does not count it as published by the authors, so the score before stays 3 of 7. Nothing from it
+counterfactual. The project does not count it as published by the authors, so the score before stays 2 of 6. Nothing from it
 was used here.
 
 ## 3. What was improved
