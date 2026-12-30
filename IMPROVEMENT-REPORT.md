@@ -140,3 +140,7 @@ arXiv source, https://arxiv.org/e-print/2511.08785v1. The input files are descri
 - improved/ (the files of this work): `README.md`; `code/`, the chain and `prompt.txt`, the placeholder for the authors' scoring
   prompt; `test/`, the code that makes the made-up files, the tests and their
   result; `out/`, the choices and the checks on printed numbers; `inputs/SOURCES.tsv`, the address of the paper's source.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
